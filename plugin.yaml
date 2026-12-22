@@ -1,0 +1,6 @@
+name: voight
+kind: model-provider
+version: 1.0.0
+description: Voight, one API key for open and frontier models
+author: Voight
+requires_hermes: ">=1.0.6"
