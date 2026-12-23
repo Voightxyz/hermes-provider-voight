@@ -1,14 +1,15 @@
 # Voight provider for Hermes Agent
 
 Use the models on [Voight](https://voight.xyz) in
-[Hermes Agent](https://github.com/NousResearch/hermes-agent): Qwen, GLM and Gemini with one API key
-and one balance.
+[Hermes Agent](https://github.com/NousResearch/hermes-agent): Qwen, GLM, Gemini, Mistral and Muse with
+one API key and one balance.
 
 ## Install
 
     hermes plugins install voight
 
-Before the catalog entry is live, install it from this repository:
+The plugin is in the [Hermes Marketplace](https://hermesagent.com/marketplace/voight). To install the
+latest code from this repository instead:
 
     hermes plugins install Voightxyz/hermes-provider-voight
 
